@@ -26,13 +26,13 @@ The database script is in the `data/` folder.
 
 | # | Question | Query file | Key finding |
 |---|----------|-----------|-------------|
-| 1 | Which countries bring in the most revenue? | `01_revenue_by_country.sql` | ___ is the top country with ___ in revenue |
-| 2 | Who are the top 10 customers? | `02_top_10_customers.sql` | The top customer is ___ with ___ spent |
-| 3 | Which genres sell best? | `03_best_selling_genres.sql` | ___ is the best-selling genre with ___ in revenue |
-| 4 | Which artists earn the most? | `04_top_artists_by_revenue.sql` | ___ is the top artist with ___ in revenue |
-| 5 | How does revenue change month by month? | `05_monthly_revenue_trend.sql` | The best month is ___ and the worst month is ___ |
-| 6 | Which employee's customers bring in the most sales? | `06_sales_by_employee.sql` | ___ leads with ___ in sales |
-| 7 | Which customers stopped buying? | `07_customers_who_stopped_buying.sql` | ___ customers have not bought in the last 12 months of the data |
+| 1 | Which countries bring in the most revenue? | `01_revenue_by_country.sql` | USA is the top country with 523.06 in revenue |
+| 2 | Who are the top 10 customers? | `02_top_10_customers.sql` | The top customer is Helena Holy with 49.62% spent |
+| 3 | Which genres sell best? | `03_best_selling_genres.sql` | Rock is the best-selling genre with 826.65 in revenue |
+| 4 | Which artists earn the most? | `04_top_artists_by_revenue.sql` | Iron Maiden is the top artist with 138.60 in revenue |
+| 5 | How does revenue change month by month? | `05_monthly_revenue_trend.sql` | The best month is Jaunary and the worst month is December |
+| 6 | Which employee's customers bring in the most sales? | `06_sales_by_employee.sql` | Jane Peacock leads with 833.04 in sales |
+| 7 | Which customers stopped buying? | `07_customers_who_stopped_buying.sql` | 0 customers have not bought in the last 12 months of the data |
 
 ## How to run this project
 
